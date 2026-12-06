@@ -5,6 +5,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { SectionHeader } from "@/components/type/section-header";
 import { useRegisterTextBlock } from "@/components/particles/use-particles";
 import type { SkillGroup } from "@/lib/schemas";
+import { SkillIcon } from "./skill-icon";
 
 interface SkillsSectionProps {
   groups: SkillGroup[];
@@ -43,8 +44,9 @@ export function SkillsSection({ groups }: SkillsSectionProps) {
               {g.items.map((item) => (
                 <li
                   key={item}
-                  className="border border-[var(--line)] px-2.5 py-1 font-mono text-[11px] text-[var(--fg)]/90 transition-colors hover:bg-[var(--fg)] hover:text-[var(--bg)]"
+                  className="inline-flex items-center gap-1.5 border border-[var(--line)] px-2.5 py-1 font-mono text-[11px] text-[var(--fg)]/90 transition-colors hover:bg-[var(--fg)] hover:text-[var(--bg)]"
                 >
+                  <SkillIcon name={item} />
                   {item}
                 </li>
               ))}
