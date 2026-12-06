@@ -3752,6 +3752,11 @@
       v.root.querySelector('[data-a="tour"]').hidden = true;
       v.root.querySelector('[data-a="speed"]').hidden = true;
       this.tour = false;
+      // rshekar.me: once the rebuild is done, show the summary briefly, then
+      // fly the cursors off and hand back the live page (toolbar included).
+      const cfg = (window.SwarmCursors && window.SwarmCursors.config) || {};
+      const ms = Number(cfg.autoClose !== undefined ? cfg.autoClose : 2500);
+      if (ms >= 0) setTimeout(() => { if (app === this) stop(true); }, ms);
     }
 
     destroy(reveal) {
