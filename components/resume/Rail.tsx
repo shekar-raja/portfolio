@@ -26,6 +26,7 @@ export function Rail({ hidden = [] }: { hidden?: string[] }) {
   return (
     <nav
       className="rail"
+      data-swarm-ignore
       aria-label="Sections"
     >
       {SECTIONS.filter((section) => !hidden.includes(section.id)).map((section) => (

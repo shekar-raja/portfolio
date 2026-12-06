@@ -8,6 +8,7 @@ import { Prose } from "@/components/resume/Prose";
 import { Entry } from "@/components/resume/Entry";
 import { Snapshot } from "@/components/resume/Snapshot";
 import { LaunchList } from "@/components/resume/LaunchList";
+import SwarmScript from "@/components/resume/SwarmScript";
 import { Skills } from "@/components/resume/Skills";
 import { Tags } from "@/components/resume/Tags";
 import { Rail } from "@/components/resume/Rail";
@@ -172,8 +173,19 @@ export default function ResumePage() {
 
         <footer>
           <div>{resume.footer.hint}</div>
+          <div style={{ marginTop: "8px" }}>
+            <a
+              href="https://califa.github.io/swarm-site/"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              Cursor effect: Swarm by Joel Califa
+            </a>
+          </div>
         </footer>
       </main>
+
+      <SwarmScript />
     </div>
   );
 }

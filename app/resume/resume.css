@@ -383,7 +383,11 @@ body:has(#resume-page) {
     color: #000000 !important;
   }
 
-  #resume-page .rail {
+  #resume-page .rail,
+  #resume-page [data-swarm-ignore],
+  [class*="swarm"],
+  button[data-swarm-trigger],
+  #swarm-trigger {
     display: none !important;
   }
 
