@@ -66,18 +66,33 @@ export const resume: ResumeData = {
   about: [
     "I've always been curious about how things work. That curiosity first led me into building full stack web applications and, over time, into data, cloud engineering, and applied AI.",
     "With **over five years of experience as a software engineer**, I now focus on designing and delivering data driven systems that turn ideas into real world solutions, from improving operational efficiency to supporting sustainability goals.",
-    "I'm currently a Cloud Data Engineer at **Koolmill Systems**, contributing to an Innovate UK funded project developing next generation smart systems for rice milling.",
+    "I'm currently a Senior Software Engineer at **Lifebridge**, building multi-agent AI workflows and a cloud-native platform that replaces legacy insurance systems. Before that I was a Cloud Data Engineer at **Koolmill Systems**, on an Innovate UK funded project developing next generation smart systems for rice milling.",
   ],
   snapshot: [
     "5+ years as a software engineer",
-    "Cloud Data Engineer at Koolmill Systems",
+    "Senior Software Engineer at Lifebridge",
     "MSc Data Science and Analytics",
     "Published Adobe XD plugin with 500+ installs",
   ],
   experience: [
     {
+      title: "Lifebridge Inc. · Senior Software Engineer",
+      meta: "Mar 2025 – Present",
+      org: "Boston, US · Remote",
+      blurb:
+        "AI agents and a cloud-native platform replacing legacy insurance systems.",
+      bullets: [
+        "Built a **multi-agent AI orchestration layer** with LangGraph and MCP as the sole engineer, replacing fragmented legacy insurance workflows with automated agent-driven processing.",
+        "Engineered a hybrid RAG pipeline (FAISS vector indexing with ColBERT reranking), improving retrieval accuracy on domain-specific insurance terminology for an IBM WatsonX-powered chatbot.",
+        "Delivered **15+ Python microservices** across NX monorepos backed by 12+ PostgreSQL entities and a Next.js frontend.",
+        "Operated Kubernetes deployments across development and production, with Azure DevOps for continuous delivery and GitHub Actions for CI.",
+        "Implemented WebSocket-based real-time updates for a ReactFlow drag-and-drop canvas used to configure insurance processes.",
+        "Centralised IAM with Keycloak, replacing fragmented auth across 7 services with a single access control point.",
+      ],
+    },
+    {
       title: "Koolmill Systems · Cloud Data Engineer",
-      meta: "Jun 2025 – Present",
+      meta: "Apr 2025 – Mar 2026",
       org: "Sheffield, UK · Innovate UK funded Digital Rice Mill Demonstrator",
       blurb:
         "A scalable cloud data platform for real-time monitoring of industrial rice milling machines.",

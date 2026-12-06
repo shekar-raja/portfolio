@@ -28,12 +28,13 @@ export const COPY = {
     short:
       "Cloud data engineer. Fascinated by all things data: pipelines, AI solutions, and applications. Five-plus years in software, curious about how things work.",
     medium:
-      "I'm Raja, a cloud data engineer who has always been curious about how things work. That curiosity took me from full stack web applications into data, cloud engineering, and applied AI. I have over five years of experience as a software engineer, and today I'm at Koolmill Systems, contributing to an Innovate UK funded project on smart systems for rice milling. What drives me is the chance to keep learning, keep building, and make solutions that matter.",
+      "I'm Raja, a cloud data engineer who has always been curious about how things work. That curiosity took me from full stack web applications into data, cloud engineering, and applied AI. I have over five years of experience as a software engineer, and today I'm a Senior Software Engineer at Lifebridge, building multi-agent AI workflows and a cloud-native insurance platform. Before that I was at Koolmill Systems, on an Innovate UK funded project on smart systems for rice milling. What drives me is the chance to keep learning, keep building, and make solutions that matter.",
     long: [
       "I'm a cloud data engineer, fascinated by all things data: building data pipelines, AI solutions, and applications.",
       "I've always been curious about how things work. That curiosity first led me into full stack web applications and, over time, into data, cloud engineering, and applied AI.",
       "With over five years as a software engineer, I now focus on designing and delivering data driven systems that turn ideas into real world solutions.",
-      "I'm currently a Cloud Data Engineer at Koolmill Systems Limited, contributing to an Innovate UK funded project developing next generation smart systems for rice milling.",
+      "I'm currently a Senior Software Engineer at Lifebridge Inc., working remotely on multi-agent AI orchestration and a cloud-native platform replacing legacy insurance systems.",
+      "Before that I was a Cloud Data Engineer at Koolmill Systems, contributing to an Innovate UK funded project developing next generation smart systems for rice milling.",
       "What drives me is the opportunity to keep learning, keep building, and create solutions that matter.",
     ],
   },
@@ -116,7 +117,7 @@ export const COPY = {
       "Opinions per day: curiously few.",
     ],
     nowTitle: "Currently",
-    nowBody: "Cloud Data Engineer at Koolmill Systems.",
+    nowBody: "Senior Software Engineer at Lifebridge.",
   },
   work: {
     title: "Work",
