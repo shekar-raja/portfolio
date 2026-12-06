@@ -3876,12 +3876,13 @@
       reducedMotion: String(pick("reducedMotion", "skip")).toLowerCase(),
     };
 
-    const here = location.pathname.replace(/\/index\.html?$/, "/") || "/";
+    const here = () => location.pathname.replace(/\/index\.html?$/, "/") || "/";
     const norm = (p) => (p.length > 1 ? p.replace(/\/+$/, "") : p);
     const pathOk = () => {
       const list = cfg.paths.split(",").map((s) => s.trim()).filter(Boolean);
       if (!list.length) return true;
-      return list.some((p) => (p.endsWith("*") ? here.startsWith(p.slice(0, -1)) : norm(p) === norm(here)));
+      const h = here();
+      return list.some((p) => (p.endsWith("*") ? h.startsWith(p.slice(0, -1)) : norm(p) === norm(h)));
     };
     const guarded = (fn) => () => {
       if (pathOk()) fn();

@@ -1,4 +1,5 @@
 import Script from "next/script";
+import { SwarmRouteGuard } from "./SwarmRouteGuard";
 
 /**
  * Swarm Cursors effect
@@ -23,6 +24,7 @@ export default function SwarmScript() {
         data-position="bottom-right"
         data-paths="/resume"
       />
+      <SwarmRouteGuard />
     </>
   );
 }
