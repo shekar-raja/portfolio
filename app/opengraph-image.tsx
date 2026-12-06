@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 
-export const alt = "Raja Shekar · Cloud Data Engineer";
+export const alt = "Raja Shekar · Senior Software Engineer";
 export const size = {
   width: 1200,
   height: 630,
@@ -57,7 +57,7 @@ export default async function Image() {
               textTransform: "uppercase",
             }}
           >
-            cloud data engineer
+            senior software engineer
           </div>
           <div
             style={{
@@ -100,7 +100,7 @@ export default async function Image() {
             <span>SPRING DYNAMICS</span>
             <span>LLMS.TXT ENABLED</span>
           </div>
-          <span>SHEFFIELD, UK</span>
+          <span>HATFIELD, UK</span>
         </div>
       </div>
     ),

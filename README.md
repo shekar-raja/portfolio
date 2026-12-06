@@ -1,6 +1,6 @@
 # rshekar.me
 
-Personal site of [Raja Shekar](https://rshekar.me), Cloud Data Engineer. Built with Next.js 16, Firebase and a fair amount of physics.
+Personal site of [Raja Shekar](https://rshekar.me), Senior Software Engineer. Built with Next.js 16, Firebase and a fair amount of physics.
 
 Design and engine adapted from [beebombshell-com](https://github.com/BeeBombshell/beebombshell-com) by Bhavya Verma.
 

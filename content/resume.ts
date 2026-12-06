@@ -55,7 +55,7 @@ export interface ResumeData {
 
 export const resume: ResumeData = {
   name: "Raja Shekar",
-  role: "Cloud Data Engineer",
+  role: "Senior Software Engineer",
   lede: "I build data platforms, pipelines and AI solutions, and I'm curious about how things work.",
   links: [
     { label: "email", href: "mailto:rshekar.contact@gmail.com" },

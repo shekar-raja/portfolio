@@ -32,10 +32,10 @@ export const metadata: Metadata = {
     template: `%s · ${SITE_NAME}`,
   },
   description:
-    "Raja Shekar is a Cloud Data Engineer fascinated by all things data: data pipelines, AI solutions, and applications.",
+    "Raja Shekar is a Senior Software Engineer fascinated by all things data: data pipelines, AI solutions, and applications.",
   keywords: [
     "Raja Shekar",
-    "Cloud Data Engineer",
+    "Senior Software Engineer",
     "Data Engineering",
     "Data Pipelines",
     "AWS",
@@ -65,14 +65,14 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: `${AUTHOR_NAME} · ${AUTHOR_ROLE}`,
     description:
-      "Cloud data engineer building data pipelines, AI solutions, and applications.",
+      "Senior software engineer building data pipelines, AI solutions, and applications.",
     siteName: SITE_NAME,
   },
   twitter: {
     card: "summary_large_image",
     title: `${AUTHOR_NAME} · ${AUTHOR_ROLE}`,
     description:
-      "Cloud data engineer building data pipelines, AI solutions, and applications.",
+      "Senior software engineer building data pipelines, AI solutions, and applications.",
   },
   robots: {
     index: true,
@@ -101,7 +101,7 @@ export default async function RootLayout({
     jobTitle: AUTHOR_ROLE,
     url: SITE_URL,
     description:
-      "Cloud Data Engineer building data pipelines, AI solutions, and applications.",
+      "Senior Software Engineer building data pipelines, AI solutions, and applications.",
     sameAs: [GITHUB_URL, LINKEDIN_URL],
     knowsAbout: [
       "Cloud Data Engineering",

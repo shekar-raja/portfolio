@@ -4,7 +4,7 @@ import { AboutContent } from "@/components/about/about-content";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "About Raja Shekar - cloud data engineer.",
+  description: "About Raja Shekar - senior software engineer.",
   alternates: {
     canonical: "/about",
   },

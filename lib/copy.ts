@@ -13,24 +13,24 @@ export const COPY = {
   },
   seo: {
     description:
-      "Raja Shekar is a cloud data engineer. Data pipelines, AI solutions, projects, writing, and views nobody asked for.",
+      "Raja Shekar is a senior software engineer. Data pipelines, AI solutions, projects, writing, and views nobody asked for.",
     ogTitle: "Raja Shekar · I'm fascinated by all things data",
     ogDescription:
-      "Cloud data engineer. Pipelines, AI, projects, writing, and a lanyard that swings.",
+      "Senior software engineer. Pipelines, AI, projects, writing, and a lanyard that swings.",
     jsonLdDescription:
-      "Cloud data engineer with 5+ years of software engineering experience, building data pipelines, AI solutions, and applications.",
+      "Senior software engineer with 5+ years of software engineering experience, building data pipelines, AI solutions, and applications.",
     badgeAlt:
       "A holographic ID badge with a glossy blob character, hanging from a black lanyard.",
   },
   bio: {
     oneLiner:
-      "Cloud data engineer. I'm fascinated by all things data.",
+      "Senior software engineer. I'm fascinated by all things data.",
     short:
-      "Cloud data engineer. Fascinated by all things data: pipelines, AI solutions, and applications. Five-plus years in software, curious about how things work.",
+      "Senior software engineer. Fascinated by all things data: pipelines, AI solutions, and applications. Five-plus years in software, curious about how things work.",
     medium:
-      "I'm Raja, a cloud data engineer who has always been curious about how things work. That curiosity took me from full stack web applications into data, cloud engineering, and applied AI. I have over five years of experience as a software engineer, and today I'm a Senior Software Engineer at Lifebridge, building multi-agent AI workflows and a cloud-native insurance platform. Before that I was at Koolmill Systems, on an Innovate UK funded project on smart systems for rice milling. What drives me is the chance to keep learning, keep building, and make solutions that matter.",
+      "I'm Raja, a senior software engineer who has always been curious about how things work. That curiosity took me from full stack web applications into data, cloud engineering, and applied AI. I have over five years of experience as a software engineer, and today I'm a Senior Software Engineer at Lifebridge, building multi-agent AI workflows and a cloud-native insurance platform. Before that I was at Koolmill Systems, on an Innovate UK funded project on smart systems for rice milling. What drives me is the chance to keep learning, keep building, and make solutions that matter.",
     long: [
-      "I'm a cloud data engineer, fascinated by all things data: building data pipelines, AI solutions, and applications.",
+      "I'm a senior software engineer, fascinated by all things data: building data pipelines, AI solutions, and applications.",
       "I've always been curious about how things work. That curiosity first led me into full stack web applications and, over time, into data, cloud engineering, and applied AI.",
       "With over five years as a software engineer, I now focus on designing and delivering data driven systems that turn ideas into real world solutions.",
       "I'm currently a Senior Software Engineer at Lifebridge Inc., working remotely on multi-agent AI orchestration and a cloud-native platform replacing legacy insurance systems.",
@@ -40,11 +40,11 @@ export const COPY = {
   },
   card: {
     label: "Raja Shekar",
-    meta: "Cloud data engineer · Data & AI.",
+    meta: "Senior software engineer · Data & AI.",
     headline: "Hi, I'm Raja. I'm fascinated by all things data.",
     headlineLead: "Hi, I'm Raja. I'm fascinated by ",
     headlineAccent: "all things data.",
-    bio: "Cloud data engineer. Fascinated by all things data: pipelines, AI solutions, and applications. Five-plus years in software, curious about how things work.",
+    bio: "Senior software engineer. Fascinated by all things data: pipelines, AI solutions, and applications. Five-plus years in software, curious about how things work.",
     chips: ["5+ yrs", "cloud data", "AWS"],
     hint: "psst, flip me",
     hintBack: "flip me back",

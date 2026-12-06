@@ -545,7 +545,7 @@ export function Badge({
           back: theme.back,
           stitching: theme.stitching,
           print: {
-            text: "RAJA SHEKAR · CLOUD DATA ENGINEER · ",
+            text: "RAJA SHEKAR · SENIOR SOFTWARE ENGINEER · ",
             phase: 40,
             color: theme.print,
             font: "500 11px var(--font-geist-mono), monospace",
@@ -563,7 +563,7 @@ export function Badge({
           back: theme.back,
           stitching: theme.stitching,
           print: {
-            text: "RAJA SHEKAR · CLOUD DATA ENGINEER · ",
+            text: "RAJA SHEKAR · SENIOR SOFTWARE ENGINEER · ",
             phase: 92,
             color: theme.print,
             font: "500 11px var(--font-geist-mono), monospace",
@@ -889,7 +889,7 @@ export function Badge({
           back: theme.back,
           stitching: theme.stitching,
           print: {
-            text: "RAJA SHEKAR · CLOUD DATA ENGINEER · ",
+            text: "RAJA SHEKAR · SENIOR SOFTWARE ENGINEER · ",
             phase: 40,
             color: theme.print,
             font: "500 11px var(--font-geist-mono), monospace",
@@ -909,7 +909,7 @@ export function Badge({
           back: theme.back,
           stitching: theme.stitching,
           print: {
-            text: "RAJA SHEKAR · CLOUD DATA ENGINEER · ",
+            text: "RAJA SHEKAR · SENIOR SOFTWARE ENGINEER · ",
             phase: 92,
             color: theme.print,
             font: "500 11px var(--font-geist-mono), monospace",

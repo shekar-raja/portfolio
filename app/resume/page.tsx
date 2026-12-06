@@ -24,7 +24,7 @@ const instrumentSerif = Instrument_Serif({
 
 const RESUME_TITLE = `${AUTHOR_NAME} · ${AUTHOR_ROLE}`;
 const RESUME_DESC =
-  "Cloud Data Engineer with 5+ years of experience building data pipelines, AI solutions, and applications.";
+  "Senior Software Engineer with 5+ years of experience building data pipelines, AI solutions, and applications.";
 
 export const metadata: Metadata = {
   title: {
